@@ -1,3 +1,6 @@
+// minimal Beispiel um ein Tastfeld auszulesen.
+// für eine Anleitung schaue in die readme.md Datei.
+
 // Hier laden wir die Library, die uns hilft das Tastfeld zu benutzen
 #include <Keypad.h>
 
