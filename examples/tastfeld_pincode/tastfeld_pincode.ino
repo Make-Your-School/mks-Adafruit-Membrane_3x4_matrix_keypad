@@ -29,7 +29,7 @@ String eingegebenerPin = "";
 
 void setup() {
   // Beginne die Kommunikation mit dem Laptop
-  Serial.begin(9600);
+  Serial.begin(115200);
   Serial.println("Bitte geben Sie den 4-stelligen Pin ein:");
 }
 

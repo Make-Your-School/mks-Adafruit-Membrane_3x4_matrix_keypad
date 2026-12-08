@@ -10,7 +10,7 @@ Ein kleines Zahlenschloss: gib den richtigen 4-stelligen PIN ein.
 ## Serieller Monitor
 
 - öffne den Seriellen Monitor
-- stelle die Geschwindigkeit auf 9600 ein
+- stelle die Geschwindigkeit auf 115200 ein
 - dort wirst du nach dem PIN gefragt
 
 ## Bedienung
