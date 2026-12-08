@@ -24,7 +24,7 @@ Keypad keypad = Keypad(makeKeymap(tasten), rowPins, colPins, REIHEN, SPALTEN);
 
 void setup() {
   // Beginne die Kommunikation mit dem Laptop
-  Serial.begin(9600);
+  Serial.begin(115200);
 }
 
 void loop() {
