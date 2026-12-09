@@ -1,5 +1,6 @@
 // minimal Beispiel um ein Tastenfeld auszulesen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-Adafruit-Membrane_3x4_matrix_keypad
 
 // die Library, die uns hilft das Tastenfeld zu benutzen
 #include <Keypad.h>
