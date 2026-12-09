@@ -39,7 +39,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("tastfeld_pincode.ino");
+    Serial.println("Tastenfeld-pincode.ino");
     Serial.println("Gib den 4-stelligen PIN ein:");
 }
 

@@ -34,7 +34,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("tastfeld_minimal.ino");
+    Serial.println("Tastenfeld-minimal.ino");
 }
 
 void loop() {
