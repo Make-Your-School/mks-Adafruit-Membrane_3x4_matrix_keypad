@@ -15,6 +15,8 @@ clone_url: "https://github.com/Make-Your-School/mks-Adafruit-Membrane_3x4_matrix
 repo_prefix: "mks"
 repo_part: "Membrane_3x4_matrix_keypad"
 embedded_example_file: "examples/Tastenfeld-minimal/Tastenfeld-minimal.ino"
+arduino_libraries:
+    - 'Keypad'
 status: 'active'
 difficulty: 'advanced'
 ---
